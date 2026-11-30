@@ -112,6 +112,15 @@ In class, multiple-choice, closed book, covering Chapters 1–7.
 
 : {tbl-colwidths="[22,8,70]"}
 
+::: {.callout-important}
+## Presentation peer review
+Rate every group you watch at the
+[**peer review form**](https://script.google.com/a/macros/ndsu.edu/s/AKfycbyU26VUaMdEJ0AcNSUlQqlHJYCZLWbEAl3x1Zl0CJk8abaIzvDdyMu9HTEl0lBjWgZs/exec).
+Sign in with your NDSU Google account and choose your name once. Then answer five
+questions from 1 to 5 for each group, ideally right after its session. You cannot
+rate your own group. If you submit again for the same group, your new rating replaces the old one.
+:::
+
 ## NDSU Academic Calendar Dates
 
 Drawn from the [NDSU Fall 2026 academic calendar](https://www.ndsu.edu/onestop/dates/calendar#fall-2026-2).
