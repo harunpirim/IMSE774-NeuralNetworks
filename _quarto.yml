@@ -67,10 +67,11 @@ website:
         contents:
           - notes/10-convolutional-networks.qmd
           - notes/11-transformers.qmd
+      # Planned for Fall 2026 but not taught; the pages are outlines only.
+      - section: "Not covered in Fall 2026"
+        contents:
           - notes/12-large-language-models.qmd
           - notes/13-graph-neural-networks.qmd
-      - section: "Generative Models"
-        contents:
           - notes/14-vaes-and-gans.qmd
           - notes/15-diffusion-models.qmd
   page-footer:
@@ -131,3 +132,6 @@ knitr:
     dpi: 150
 
 bibliography: references.bib
+
+filters:
+  - assets/filters/uncovered.lua

@@ -1,6 +1,6 @@
 ---
 title: "Convolutional and Residual Networks"
-subtitle: "Weeks 10–11 · Sessions 20–21 · October 29 & November 3, 2026"
+subtitle: "Weeks 10–13 · Sessions 20–26 · October 29 – November 19, 2026"
 description: "Why images need their own layers: invariance and equivariance, the convolution operation in 1D and 2D, padding, stride, dilation, channels, receptive fields, pooling and upsampling, the classic ImageNet architectures, and then residual connections and batch normalization — the two ideas that let convolutional networks grow from eight layers to hundreds."
 categories: [architectures]
 
@@ -20,7 +20,7 @@ format:
 ::: {.lecture-meta}
 **Reading** Prince, *Understanding Deep Learning*, Chapters 10–11 (pp. 161–206) &nbsp;·&nbsp;
 **UDL notebooks** 10.1–10.5, 11.1–11.3 &nbsp;·&nbsp;
-**Next** Transformers, Thursday, November 5
+**Next** Transformers, Tuesday, November 24
 :::
 
 ::: {.callout-note appearance="simple"}
@@ -34,7 +34,7 @@ are ours. A complete cross-reference table appears in @sec-reference-map.
 
 ## Learning Objectives
 
-By the end of these two sessions you should be able to:
+By the end of these sessions you should be able to:
 
 1. State the three properties of images that make fully connected networks a poor fit, and define **invariance** and **equivariance** to a transformation.
 2. Write the 1D and 2D **convolution** operations, and compute the output size of a convolutional layer from its kernel size, **stride**, **padding**, and **dilation**.
@@ -1451,7 +1451,7 @@ reducing *internal covariate shift*, has not held up [@santurkar2018]; the
 smoothing of the loss surface is the better-supported explanation. They also
 survey the alternatives of @fig-udl-11-14: **LayerNorm** normalizes each
 example over its own channels and positions and needs no batch (it is the
-normalization in transformers, next week); **GroupNorm** and **InstanceNorm**
+normalization in transformers); **GroupNorm** and **InstanceNorm**
 normalize over subsets of channels. All keep a learned $\gamma$ and $\delta$
 per channel.
 
@@ -1532,8 +1532,8 @@ estimation, predicting one heat map per joint (@fig-udl-11-12).
 ## U-Nets in this course
 U-Net is the single most reused architecture in applied deep learning: medical
 segmentation, defect segmentation on production images, depth estimation,
-inpainting, and image-to-image translation all use it. It also returns in
-Week 15 as the denoiser inside diffusion models.
+inpainting, and image-to-image translation all use it. It is also the denoiser
+inside diffusion models (Chapter 18).
 :::
 
 ### Why do residual networks work so well?

@@ -21,7 +21,8 @@ format:
 ::: {.lecture-meta}
 **Reading** Glassner, *Deep Learning: A Visual Approach*, Chapter 20 (pp. 565–599) &nbsp;·&nbsp;
 **Also** Prince, *Understanding Deep Learning*, Chapter 12 (pp. 207–239) &nbsp;·&nbsp;
-**No class** Thursday, November 26 (Thanksgiving)
+**No class** Thursday, November 26 (Thanksgiving) &nbsp;·&nbsp;
+**Next** Paper presentations, Tuesday, December 1
 :::
 
 ::: {.callout-note appearance="simple"}

@@ -59,9 +59,12 @@ MIT Press, 2024.
 
 We work through *Understanding Deep Learning* from the ground up: shallow and
 deep networks, how they are trained, how to tell whether they work, and then the
-architectures that define the modern field — convolutional networks,
-transformers and language models, graph neural networks, and generative models
-including VAEs, GANs, and diffusion.
+architectures that define the modern field. In Fall 2026 the lectures covered
+convolutional and residual networks and transformers. Language models, graph
+neural networks, and generative models were planned but not taught. Their notes
+remain as outlines, and the [Schedule](schedule.qmd) marks them in red. The
+course closes with student presentations of landmark papers, from the
+perceptron to the transformer.
 
 Every topic pairs the mathematics with a working PyTorch implementation. You
 will finish the semester having built and evaluated a deep learning system on a
@@ -73,7 +76,7 @@ problem you chose yourself.
 |:---------------|-------:|:---------------------------------------|
 | Assignments | 30% | Roughly weekly, submitted as notebooks |
 | Midterm exam | 20% | In class, multiple choice, Thursday, October 22 |
-| Presentation | 20% | Recent paper, December 3 / 8 / 10 |
+| Presentation | 20% | Landmark paper, in groups, December 1 / 3 / 8 / 10 |
 | Project | 30% | Final report due Monday, December 14 |
 
 : {tbl-colwidths="[30,14,56]"}

@@ -28,6 +28,11 @@ tr.noclass td {
   font-style: italic;
 }
 
+/* Planned but not taught in Fall 2026 (schedule and sidebar). */
+.uncovered {
+  color: #c0392b;
+}
+
 /* Give figures a little breathing room. */
 figure {
   margin: 1.75rem auto;

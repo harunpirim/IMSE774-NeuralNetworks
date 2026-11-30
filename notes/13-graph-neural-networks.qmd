@@ -1,6 +1,6 @@
 ---
 title: "Graph Neural Networks"
-subtitle: "Week 13 · November 17 & 19, 2026"
+subtitle: "Planned for Week 13 · not covered in Fall 2026"
 description: "Representing graphs, permutation equivariance, message passing, and graph-level tasks."
 categories: [architectures]
 ---
@@ -9,9 +9,9 @@ categories: [architectures]
 **Reading** Prince, *Understanding Deep Learning*, Chapter 13
 :::
 
-::: {.callout-warning appearance="simple"}
-These notes are still being written. The reading above is authoritative until
-this banner disappears.
+::: {.callout-important appearance="simple"}
+## Not covered in Fall 2026
+This lecture was planned for November 17 and 19 but was not taught; those sessions went to residual networks and the PyTorch labs. The outline below is kept for self-study, with Chapter 13 as the reading.
 :::
 
 ## Learning Objectives

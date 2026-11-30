@@ -1,18 +1,17 @@
 ---
 title: "Large Language Models"
-subtitle: "Week 12 · November 10 & 12, 2026"
+subtitle: "Planned for Week 12 · not covered in Fall 2026"
 description: "Pretraining, scaling laws, tokenization, rotary embeddings, and efficient inference."
 categories: [architectures]
 ---
 
 ::: {.lecture-meta}
-**Reading** Prince, *Understanding Deep Learning*, Chapter 12 and supplementary notes &nbsp;·&nbsp;
-**Due** Project progress update, Thursday, November 12
+**Reading** Prince, *Understanding Deep Learning*, Chapter 12 and supplementary notes
 :::
 
-::: {.callout-warning appearance="simple"}
-These notes are still being written. The reading above is authoritative until
-this banner disappears.
+::: {.callout-important appearance="simple"}
+## Not covered in Fall 2026
+This lecture was planned for November 10 and 12 but was not taught; those sessions went to convolutional networks. The outline below is kept for self-study, with Chapter 12 as the reading. The transformer architecture itself is covered in the [transformers note](11-transformers.qmd).
 :::
 
 ## Learning Objectives

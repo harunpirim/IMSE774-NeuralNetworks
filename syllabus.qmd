@@ -112,10 +112,20 @@ required.
 
 ### Paper Presentation (20%)
 
-Each student presents a recent paper, discussing the novelty of its ideas and
-possible directions for future research. Presentations take place on
-**December 3, 8, and 10, 2026**. Paper selections must be approved by
-**Thursday, November 5, 2026**. A grading rubric will be posted on Blackboard.
+Students present in small groups. Each group teaches one landmark paper from
+James V. Stone, *The Artificial Intelligence Papers* (2024), to the class. The
+presentation covers the paper's central idea, one key equation with a worked
+example, a small demonstration, and the paper's evidence and limitations.
+Presentations take place on **December 1, 3, 8, and 10, 2026**. The papers and
+dates are listed on the [Schedule](schedule.qmd) page. Groups and papers were
+chosen through a signup sheet starting **Thursday, November 5, 2026**. The
+guidelines and grading rubric are on Blackboard.
+
+::: {.callout-note appearance="simple"}
+The original plan was for each student to present a recent paper on December 3,
+8, and 10. It changed to group presentations of landmark papers, with the first
+session moved up to December 1.
+:::
 
 ### Project (30%)
 
@@ -159,11 +169,11 @@ absences.
 | Tuesday, August 25 | First day of class |
 | Thursday, October 8 | Project proposal due |
 | Thursday, October 22 | **Midterm exam (in class)** |
-| Thursday, November 5 | Presentation paper selection due |
-| Friday, November 13 | Last day to drop with a 'W' (NDSU deadline) |
+| Thursday, November 5 | Presentation signup opens |
 | Thursday, November 12 | Project progress update due |
+| Friday, November 13 | Last day to drop with a 'W' (NDSU deadline) |
 | Thursday, November 26 | **No class — Thanksgiving** |
-| Dec 3, 8, 10 | Student presentations |
+| Dec 1, 3, 8, 10 | Student paper presentations |
 | Thursday, December 10 | Last class meeting |
 | Monday, December 14 | **Final project report due** |
 

@@ -1,6 +1,6 @@
 ---
 title: "Variational Autoencoders and GANs"
-subtitle: "Week 14 · November 24, 2026"
+subtitle: "Planned for Week 14 · not covered in Fall 2026"
 description: "Latent variable models, the evidence lower bound, adversarial training, and mode collapse."
 categories: [generative]
 ---
@@ -9,9 +9,9 @@ categories: [generative]
 **Reading** Prince, *Understanding Deep Learning*, Chapters 15 and 17
 :::
 
-::: {.callout-warning appearance="simple"}
-These notes are still being written. The reading above is authoritative until
-this banner disappears.
+::: {.callout-important appearance="simple"}
+## Not covered in Fall 2026
+This lecture was planned for November 24 but was not taught; that session went to transformers. Both models were presented in class through their original papers on December 8. The outline below is kept for self-study, with Chapters 15 and 17 as the reading.
 :::
 
 ## Learning Objectives

@@ -1,6 +1,6 @@
 ---
 title: "Diffusion Models"
-subtitle: "Week 15 · December 1, 2026"
+subtitle: "Planned for Week 15 · not covered in Fall 2026"
 description: "The forward noising process, learning to denoise, sampling, and conditional generation."
 categories: [generative]
 ---
@@ -9,9 +9,9 @@ categories: [generative]
 **Reading** Prince, *Understanding Deep Learning*, Chapter 18
 :::
 
-::: {.callout-warning appearance="simple"}
-These notes are still being written. The reading above is authoritative until
-this banner disappears.
+::: {.callout-important appearance="simple"}
+## Not covered in Fall 2026
+This lecture was planned for December 1 but was not taught; that session went to student paper presentations. Diffusion models were presented in class through their original paper on December 10. The outline below is kept for self-study, with Chapter 18 as the reading.
 :::
 
 ## Learning Objectives

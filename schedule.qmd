@@ -13,6 +13,15 @@ Thirty-one class meetings run from **Tuesday, August 25** through **Thursday,
 December 10, 2026**. Chapter numbers refer to Prince, *Understanding Deep
 Learning* (MIT Press, 2024).
 
+This page records the course as it was taught. Through the midterm the course
+followed the original plan. After it, convolutional networks took five sessions
+instead of two, and the final week of lectures went to student paper
+presentations. Topics that were planned but not taught stay on this page,
+[~~struck through in red~~]{.uncovered}. Their lecture notes remain as outlines under *Not covered
+in Fall 2026*. Variational autoencoders, GANs, and diffusion models were still
+discussed in class, through the student presentations of the papers that
+introduced them.
+
 ::: {.callout-tip appearance="simple"}
 Read the assigned chapter **before** the first meeting of the week. Lecture time
 is spent on the parts that are hard to get from reading alone: derivations,
@@ -22,7 +31,7 @@ Weekly assignments are posted in Blackboard with their own due dates; the **Due*
 column below carries only the exam and project milestones.
 :::
 
-## Weekly Plan
+## Week by Week
 
 | Week | Dates | Topic | Reading | Due |
 |:--:|:--------------|:-----------------------------------|:--------|:-----------|
@@ -36,12 +45,12 @@ column below carries only the exam and project milestones.
 | 8 | Oct 13, 15 | Measuring performance | Ch. 8 | — |
 | 9 | Oct 20, 22 | Midterm review; **midterm Oct 22** | Ch. 1–7 | **Midterm** |
 | 10 | Oct 27, 29 | Regularization; convolutional networks | Ch. 9–10 | — |
-| 11 | Nov 3, 5 | Residual networks; transformers | Ch. 11–12 | **Paper choice** |
-| 12 | Nov 10, 12 | Large language models | Ch. 12 + notes | **Progress** |
-| 13 | Nov 17, 19 | Graph neural networks | Ch. 13 | — |
-| 14 | Nov 24 | VAEs & GANs *(no class Nov 26)* | Ch. 15, 17 | — |
-| 15 | Dec 1, 3 | Diffusion models; presentations begin | Ch. 18 | — |
-| 16 | Dec 8, 10 | Student presentations | — | **Report Dec 14** |
+| 11 | Nov 3, 5 | Convolutional networks | Ch. 10 | **Paper choice** |
+| 12 | Nov 10, 12 | Convolutional networks; [~~large language models~~]{.uncovered} | Ch. 10 | **Progress** |
+| 13 | Nov 17, 19 | Residual networks; PyTorch labs; [~~graph neural networks~~]{.uncovered} | Ch. 11 | — |
+| 14 | Nov 24 | Transformers; [~~VAEs & GANs~~]{.uncovered} *(no class Nov 26)* | Ch. 12; Glassner Ch. 20 | — |
+| 15 | Dec 1, 3 | Paper presentations; [~~diffusion models~~]{.uncovered} | Papers | — |
+| 16 | Dec 8, 10 | Paper presentations; wrap-up | Papers | **Report Dec 14** |
 
 : {tbl-colwidths="[6,16,34,16,18]"}
 
@@ -87,28 +96,43 @@ In class, multiple-choice, closed book, covering Chapters 1–7.
 
 ### Part III — Architectures
 
+Each session lists what was taught. A red, struck-through topic is the one
+originally planned for that session that was not taught.
+
 | Date | Session | Topic |
 |:-------------|:--:|:-----------------------------------------------------|
 | Thu, Oct 29 | 20 | Convolution, pooling, and image classification |
-| Tue, Nov 3 | 21 | Residual connections, batch norm, and modern CNNs |
-| Thu, Nov 5 | 22 | Self-attention and the transformer block; positional encoding; encoder, decoder, and encoder–decoder models |
-| Tue, Nov 10 | 23 | Pretraining, fine-tuning, and scaling laws |
-| Thu, Nov 12 | 24 | Tokenization, RoPE, KV caching, and inference efficiency |
-| Tue, Nov 17 | 25 | Graph representation; permutation equivariance |
-| Thu, Nov 19 | 26 | Graph convolutions; node, edge, and graph-level tasks |
+| Tue, Nov 3 | 21 | Convolutional networks, continued |
+| Thu, Nov 5 | 22 | Convolutional networks, continued |
+| Tue, Nov 10 | 23 | Convolutional networks, continued; [~~pretraining, fine-tuning, and scaling laws~~]{.uncovered} |
+| Thu, Nov 12 | 24 | Convolutional networks, continued; [~~tokenization, RoPE, KV caching, and inference efficiency~~]{.uncovered} |
+| Tue, Nov 17 | 25 | Residual connections, batch norm, and modern CNNs; [~~graph representation and permutation equivariance~~]{.uncovered} |
+| Thu, Nov 19 | 26 | PyTorch labs: fully connected, convolutional, residual, and U-Net models; [~~graph convolutions~~]{.uncovered} |
+| Tue, Nov 24 | 27 | Self-attention and the transformer; BERT and GPT-2; [~~VAEs and GANs~~]{.uncovered} |
+| Thu, Nov 26 | — | *No class — Thanksgiving holiday* |
 
 : {tbl-colwidths="[22,8,70]"}
 
-### Part IV — Generative Models & Presentations
+### Part IV — Paper Presentations
 
-| Date | Session | Topic |
+Student groups teach landmark papers from James V. Stone, *The Artificial
+Intelligence Papers* (2024). The diffusion
+lecture planned for December 1, [~~denoising diffusion: forward process,
+reverse process, sampling~~]{.uncovered}, gave way to the first presentations.
+
+| Date | Session | Paper |
 |:-------------|:--:|:-----------------------------------------------------|
-| Tue, Nov 24 | 27 | Latent variable models: VAEs and GANs |
-| Thu, Nov 26 | — | *No class — Thanksgiving holiday* |
-| Tue, Dec 1 | 28 | Denoising diffusion: forward process, reverse process, sampling |
-| Thu, Dec 3 | 29 | Student presentations |
-| Tue, Dec 8 | 30 | Student presentations |
-| Thu, Dec 10 | 31 | Student presentations; course wrap-up |
+| Tue, Dec 1 | 28 | [The Perceptron](https://doi.org/10.1037/h0042519) (Rosenblatt, 1958) |
+| | | [Neural Networks and Physical Systems with Emergent Collective Computational Abilities](https://doi.org/10.1073/pnas.79.8.2554) (Hopfield, 1982) |
+| | | [Boltzmann Machines: Constraint Satisfaction Networks That Learn](https://www.cs.toronto.edu/~fritz/absps/bmtr.pdf) (Hinton, Sejnowski, and Ackley, 1984) |
+| Thu, Dec 3 | 29 | [Learning Internal Representations by Error Propagation](https://www.cs.toronto.edu/~bonner/courses/2016s/csc321/readings/Learning%20representations%20by%20back-propagating%20errors.pdf) (Rumelhart, Hinton, and Williams, 1985) |
+| | | [Neuronlike Adaptive Elements That Can Solve Difficult Learning Control Problems](https://doi.org/10.1109/TSMC.1983.6313077) (Barto, Sutton, and Anderson, 1983) |
+| | | [Backpropagation Applied to Handwritten Zip Code Recognition](https://doi.org/10.1162/neco.1989.1.4.541) (LeCun et al., 1989) and [ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html) (Krizhevsky, Sutskever, and Hinton, 2012) |
+| Tue, Dec 8 | 30 | [A Neural Probabilistic Language Model](https://proceedings.neurips.cc/paper_files/paper/2000/hash/728f206c2a01bf572b5940d7d9a8fa4c-Abstract.html) (Bengio, Ducharme, and Vincent, 2000) |
+| | | [Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114) (Kingma and Welling, 2013) |
+| | | [Generative Adversarial Nets](https://arxiv.org/abs/1406.2661) (Goodfellow et al., 2014) |
+| Thu, Dec 10 | 31 | [Deep Unsupervised Learning Using Nonequilibrium Thermodynamics](https://proceedings.mlr.press/v37/sohl-dickstein15.html) (Sohl-Dickstein et al., 2015) |
+| | | [Attention Is All You Need](https://arxiv.org/abs/1706.03762) (Vaswani et al., 2017); course wrap-up |
 
 : {tbl-colwidths="[22,8,70]"}
 
